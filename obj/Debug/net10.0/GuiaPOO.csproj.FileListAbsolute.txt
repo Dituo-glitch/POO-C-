@@ -1,0 +1,14 @@
+C:\amd\ñamiñami\guiapoo\bin\Debug\net10.0\GuiaPOO.exe
+C:\amd\ñamiñami\guiapoo\bin\Debug\net10.0\GuiaPOO.deps.json
+C:\amd\ñamiñami\guiapoo\bin\Debug\net10.0\GuiaPOO.runtimeconfig.json
+C:\amd\ñamiñami\guiapoo\bin\Debug\net10.0\GuiaPOO.dll
+C:\amd\ñamiñami\guiapoo\bin\Debug\net10.0\GuiaPOO.pdb
+C:\amd\ñamiñami\guiapoo\obj\Debug\net10.0\GuiaPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\amd\ñamiñami\guiapoo\obj\Debug\net10.0\GuiaPOO.AssemblyInfoInputs.cache
+C:\amd\ñamiñami\guiapoo\obj\Debug\net10.0\GuiaPOO.AssemblyInfo.cs
+C:\amd\ñamiñami\guiapoo\obj\Debug\net10.0\GuiaPOO.csproj.CoreCompileInputs.cache
+C:\amd\ñamiñami\guiapoo\obj\Debug\net10.0\GuiaPOO.dll
+C:\amd\ñamiñami\guiapoo\obj\Debug\net10.0\refint\GuiaPOO.dll
+C:\amd\ñamiñami\guiapoo\obj\Debug\net10.0\GuiaPOO.pdb
+C:\amd\ñamiñami\guiapoo\obj\Debug\net10.0\GuiaPOO.genruntimeconfig.cache
+C:\amd\ñamiñami\guiapoo\obj\Debug\net10.0\ref\GuiaPOO.dll
